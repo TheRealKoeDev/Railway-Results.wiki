@@ -1,3 +1,4 @@
+## Result ##
 Is a plain Monad to detect if a operation was successful.
 
  ```csharp
