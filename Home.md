@@ -1,6 +1,7 @@
 ## Monads
 * ### [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
 * ### [ResultWithValue](/TheRealKoeDev/Railway-Results/wiki/ResultWithValue)
+* ### [ResultWithValueOrError](/TheRealKoeDev/Railway-Results/wiki/ResultWithValueOrError)
 
 ### Result with Error ##
 Is a Monad that contains a Error if the oparation failed.
@@ -10,17 +11,6 @@ Is a Monad that contains a Error if the oparation failed.
     
     ResultWithError<string> success = ResultWithError<string>.Success();
     ResultWithError<string> error = ResultWithError<string>.Error("Not OK");  
-```
-
-### Result with Value or Error ##
-Is a Monad that contains Either a Value if the oparation was successful or an Error if the operation was a failture.
-
- ```csharp
-    Result<string, int> successImplicit = "OK";
-    Result<string, int> errorImplicit = 404;
-    
-    Result<string, int> success = Result<string, int>.Success("OK");
-    Result<string, int> error = Result<string, int>.Error(404);  
 ```
 
 ## Usage ##
