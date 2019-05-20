@@ -1,6 +1,6 @@
 ## Monads
 * ### [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
-* ### [Result<TValue>](/TheRealKoeDev/Railway-Results/wiki/ResultWithValue)
+* ### [ResultWithValue](/TheRealKoeDev/Railway-Results/wiki/ResultWithValue)
 
 ### Result with Error ##
 Is a Monad that contains a Error if the oparation failed.
