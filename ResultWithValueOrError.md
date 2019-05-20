@@ -48,19 +48,19 @@ public Result<TNewValue,TNewError> Either<TNewValue,TNewError>(Func<TValue, TNew
 ### Bind
 ```csharp
 public ResultWithError<TError> Bind(Func<TValue, ResultWithError<TError>> onSuccess);
-public Result<TNewValue, TError> Bind<TNewValue>(Func<TValue, Result<TNewValue, TError>> onSuccess)
+public Result<TNewValue, TError> Bind<TNewValue>(Func<TValue, Result<TNewValue, TError>> onSuccess);
 public TResult Bind<TResult>(Func<TValue, TResult> onSuccess, Func<TError, TResult> onError) where TResult : IResult;
 ```
 
 ### BindOnError
 ```csharp
-public Result<TValue> BindOnError(Func<TError, Result<TValue>> onError)
+public Result<TValue> BindOnError(Func<TError, Result<TValue>> onError);
 public Result<TValue, TNewError> BindOnError<TNewError>(Func<TError, Result<TValue, TNewError>> onError)
 ```
 
 ### Ensure
 ```csharp
-public Result<TValue, TError> Ensure(Func<TValue, bool> condition, Func<TError> error)
+public Result<TValue, TError> Ensure(Func<TValue, bool> condition, Func<TError> error);
 ```
 
 ### Match
