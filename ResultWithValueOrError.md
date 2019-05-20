@@ -95,5 +95,5 @@ public Result<TValue> AsResultWithValue();
 
 ### AsResultWithError
 ```csharp
-ResultWithError<TError> AsResultWithError();
+public ResultWithError<TError> AsResultWithError();
 ```
