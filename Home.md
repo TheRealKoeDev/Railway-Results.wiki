@@ -1,6 +1,7 @@
 ## Monads
 * ### [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
 * ### [ResultWithValue](/TheRealKoeDev/Railway-Results/wiki/ResultWithValue)
+* ### [ResultWithError](/TheRealKoeDev/Railway-Results/wiki/ResultWithError)
 * ### [ResultWithValueOrError](/TheRealKoeDev/Railway-Results/wiki/ResultWithValueOrError)
 
 ### Result with Error ##
