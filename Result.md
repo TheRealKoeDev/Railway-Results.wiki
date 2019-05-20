@@ -1,5 +1,3 @@
-Is a simple Monad without Value or Error.
-
 NameSpace: KoeLib.Patterns.Railway.Results
 
 ### Example
