@@ -1,13 +1,4 @@
-### Result ##
-Is a plain Monad to detect if a operation was successful.
-
- ```csharp
-    Result successImplicit = true;
-    Result errorImplicit = false;
-    
-    Result success = Result.Success();
-    Result error = Result.Error();    
-```
+* ### [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
 
 ### Result with Value ##
 Is a Monad that contains a Value if the oparation was successful.
