@@ -1,15 +1,6 @@
 ## Monads
 * ### [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
-
-### Result with Value ##
-Is a Monad that contains a Value if the oparation was successful.
-
- ```csharp
-    Result<string> successImplicit = "OK";
-    
-    Result<string> success = Result<string>.Success("OK");
-    Result<string> error = Result<string>.Error();  
-```
+* ### [Result<TValue>](/TheRealKoeDev/Railway-Results/wiki/ResultWithValue)
 
 ### Result with Error ##
 Is a Monad that contains a Error if the oparation failed.
