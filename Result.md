@@ -26,7 +26,7 @@ public static void Main()
 
     string status = NetworkIsAvailable()
     .Bind(() => CanPingAddress(address, 1000))
-    .Match(() => "is accessible", () => "is not accessible");
+    .Match(() => "accessible", () => "not accessible");
 
     Console.WriteLine($"{address} is {status}.");
     Console.ReadLine();
