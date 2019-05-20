@@ -1,3 +1,4 @@
+## Monads
 * ### [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
 
 ### Result with Value ##
