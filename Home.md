@@ -1,8 +1,8 @@
 ## Monads
-* ### [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
-* ### [ResultWithValue](/TheRealKoeDev/Railway-Results/wiki/ResultWithValue)
-* ### [ResultWithError](/TheRealKoeDev/Railway-Results/wiki/ResultWithError)
-* ### [ResultWithValueOrError](/TheRealKoeDev/Railway-Results/wiki/ResultWithValueOrError)
+* [Result](/TheRealKoeDev/Railway-Results/wiki/Result)
+* [ResultWithValue](/TheRealKoeDev/Railway-Results/wiki/ResultWithValue)
+* [ResultWithError](/TheRealKoeDev/Railway-Results/wiki/ResultWithError)
+* [ResultWithValueOrError](/TheRealKoeDev/Railway-Results/wiki/ResultWithValueOrError)
 
 ### Result with Error ##
 Is a Monad that contains a Error if the oparation failed.
