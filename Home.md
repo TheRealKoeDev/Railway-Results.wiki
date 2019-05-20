@@ -4,15 +4,6 @@
 * [ResultWithError](/TheRealKoeDev/Railway-Results/wiki/ResultWithError)
 * [ResultWithValueOrError](/TheRealKoeDev/Railway-Results/wiki/ResultWithValueOrError)
 
-### Result with Error ##
-Is a Monad that contains a Error if the oparation failed.
-
- ```csharp
-    ResultWithError<string> errorImplicit = "Not OK";
-    
-    ResultWithError<string> success = ResultWithError<string>.Success();
-    ResultWithError<string> error = ResultWithError<string>.Error("Not OK");  
-```
 
 ## Usage ##
 
