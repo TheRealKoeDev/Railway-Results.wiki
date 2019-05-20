@@ -86,7 +86,7 @@ public Result<TValue,TError> Either<TValue,TError>(Func<TValue> onSuccess, Func<
 ```csharp
 public Result Bind(Func<Result> onSuccess);
 public Result<TValue> Bind<TValue>(Func<Result<TValue>> onSuccess);
-public TResult Bind<TResult>(Func<TResult> onSuccess, Func<TResult> onError);
+public TResult Bind<TResult>(Func<TResult> onSuccess, Func<TResult> onError) where TResult: IResult;
 ```
 
 ### BindOnError
