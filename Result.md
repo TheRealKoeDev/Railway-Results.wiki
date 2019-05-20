@@ -1,5 +1,7 @@
 Is a simple Monad without Value or Error.
 
+NameSpace: KoeLib.Patterns.Railway.Results
+
 ### Example
 ```csharp
 
@@ -31,8 +33,8 @@ public static void Main()
     Console.WriteLine($"{address} is {status}.");
     Console.ReadLine();
 }
-
 ```
+
 ## Implicit Operators
 
 ```csharp
