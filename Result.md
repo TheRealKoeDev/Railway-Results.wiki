@@ -33,17 +33,35 @@ public static void Main()
 }
 
 ```
+## Implicit Operators
+
+```csharp
+public static implicit operator Result(bool success);
+```
 
 ## Static Methods
 
+### Success
 ```csharp
 public static Result Success();
-public static Result Error();
+```
 
+### Error
+```csharp
+public static Result Error();
+```
+
+### Combine
+```csharp
 public static Result Combine(params Result[] results);
+```
+
+### Try
+```csharp
 public static TryCatchResult<T> Try<T>(Func<T> func);
 ```
 ## Instance Methods
+
 ### OnSuccess
 ```csharp
 public Result OnSuccess(Action onSuccess);
