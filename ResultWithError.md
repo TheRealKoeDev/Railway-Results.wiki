@@ -44,6 +44,11 @@ public static implicit operator Result(Result<TValue, TError> result);
 
 ## Static Methods
 
+### Create
+```csharp
+public static ResultWithError<TError> Crerate(bool success, Func<TError> errorFunc);
+```
+
 ### Success
 ```csharp
 public static ResultWithError<TError> Success();
