@@ -1,6 +1,6 @@
 NameSpace: KoeLib.Patterns.Railway.Results
 
-## Example
+### Example
 ```csharp     
 public static Result<string> GetPageContent(string address)
 {
