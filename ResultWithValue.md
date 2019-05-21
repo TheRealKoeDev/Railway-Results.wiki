@@ -55,7 +55,7 @@ public static implicit operator Result(Result<TValue> result);
 
 ### Create
 ```csharp
-public static Result<TValue> Crerate(bool success, Func<TValue> valueFunc);
+public static Result<TValue> Create(bool success, Func<TValue> valueFunc);
 ```
 
 ### Success
