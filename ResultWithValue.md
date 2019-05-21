@@ -1,5 +1,50 @@
 NameSpace: KoeLib.Patterns.Railway.Results
 
+## Example
+```csharp
+public static void Main()
+        {
+            string address = "https://www.google.com";
+
+            string status = GetPageContent(address)
+            .Bind(content => StoreInDirectory(content, address + ".html"))
+            .Match(() => "succeeded", () => "failed");
+
+            Console.WriteLine($"{address} download and storage has {status}.");
+            Console.ReadLine();
+        }
+
+       
+        public static Result<string> GetPageContent(string address)
+        {
+            try
+            {
+                using (WebClient client = new WebClient())
+                {
+                    return client.DownloadString(address);
+                }
+            }
+            catch
+            {
+                return Result<string>.Error();
+            }
+        }
+
+        public static Result StoreInDirectory(string content, string filename)
+        {
+            try
+            {
+                DirectoryInfo directory = Directory.CreateDirectory(Path.GetFullPath(Path.Combine(Environment.CurrentDirectory, "example-downloads")));
+                File.WriteAllText(directory.FullName + "\\" + Path.GetFileName(filename), content);
+                return true;
+            }
+            catch(Exception e)
+            {
+                return false;
+            }
+        }
+```
+
 ## Implicit Operators
 
 ```csharp
