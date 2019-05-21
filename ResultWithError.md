@@ -1,5 +1,40 @@
 NameSpace: KoeLib.Patterns.Railway.Results
 
+### Example
+```csharp
+
+public static ResultWithError<string> NetworkIsAvailable()
+    => NetworkInterface.GetIsNetworkAvailable() ? ResultWithError<string>.Success() : "No network connection available.";
+
+public static ResultWithError<string> CanPingAddress(string address, int timeout)
+{
+    using (Ping ping = new Ping())
+    {
+        try
+        {
+            bool success = ping.Send(address, timeout).Status == IPStatus.Success;
+            return success ? ResultWithError<string>.Success() : "Ping failed.";
+        }
+        catch(Exception e)
+        {
+            return e.InnerException == null ? e.Message : e.InnerException.Message;
+        }
+    }
+}
+
+public static void Main()
+{
+    string address = "www.google.com";
+
+    string status = NetworkIsAvailable()
+    .Bind(() => CanPingAddress(address, 1000))
+    .Match(() => $"{address} is accessible.", error => error);
+
+    Console.WriteLine(status);
+    Console.ReadLine();
+}
+```
+
 ## Implicit Operators
 
 ```csharp
