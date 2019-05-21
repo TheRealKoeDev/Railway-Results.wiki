@@ -15,7 +15,7 @@ public static implicit operator ResultWithError<TError>(Result<TValue, TError> r
 
 ### Create
 ```csharp
-public static Result<TValue, TError> Crerate(bool success, Func<TValue> valueFunc, Func<TError> errorFunc);
+public static Result<TValue, TError> Create(bool success, Func<TValue> valueFunc, Func<TError> errorFunc);
 ```
 
 ### Success
