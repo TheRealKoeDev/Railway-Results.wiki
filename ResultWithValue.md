@@ -1,19 +1,7 @@
 NameSpace: KoeLib.Patterns.Railway.Results
 
 ## Example
-```csharp
-public static void Main()
-{
-    string address = "https://www.google.com";
-
-    string status = GetPageContent(address)
-    .Bind(content => StoreContent(content, address + ".html"))
-    .Match(() => "succeeded", () => "failed");
-
-     Console.WriteLine($"{address} download and storage has {status}.");
-     Console.ReadLine();
-}
-       
+```csharp     
 public static Result<string> GetPageContent(string address)
 {
     try
@@ -41,6 +29,18 @@ public static Result StoreContent(string content, string filename)
     {
         return false;
     }
+}
+
+public static void Main()
+{
+    string address = "https://www.google.com";
+
+    string status = GetPageContent(address)
+    .Bind(content => StoreContent(content, address + ".html"))
+    .Match(() => "succeeded", () => "failed");
+
+     Console.WriteLine($"{address} download and storage has {status}.");
+     Console.ReadLine();
 }
 ```
 
