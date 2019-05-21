@@ -26,11 +26,11 @@ public static void Main()
 {
     string address = "www.google.com";
 
-    string status = NetworkIsAvailable()
+    string message = NetworkIsAvailable()
     .Bind(() => CanPingAddress(address, 1000))
     .Match(() => $"{address} is accessible.", error => error);
 
-    Console.WriteLine(status);
+    Console.WriteLine(message);
     Console.ReadLine();
 }
 ```
