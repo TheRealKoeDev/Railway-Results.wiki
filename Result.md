@@ -41,6 +41,11 @@ public static implicit operator Result(bool success);
 
 ## Static Methods
 
+### Create
+```csharp
+public static Result Create(bool success);
+```
+
 ### Success
 ```csharp
 public static Result Success();
