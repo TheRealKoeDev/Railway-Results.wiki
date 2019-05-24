@@ -74,18 +74,18 @@ public T Match<T>(Func<TValue, T> onSuccess, Func<TError, T> onError);
 ```
 ### KeepOnSuccess
 ```csharp
-public Result KeepOnSuccess<T>(Func<TValue,T> onSuccess, out T kept);
+public Result<TValue, TError> KeepOnSuccess<T>(Func<TValue,T> onSuccess, out T kept);
 ```
 
 ### KeepOnError
 ```csharp
-public Result KeepOnError<T>(Func<TError, T> onError, out T kept);
+public Result<TValue, TError> KeepOnError<T>(Func<TError, T> onError, out T kept);
 ```
 
 ### KeepEither
 ```csharp
-public Result KeepEither<T>(Func<TValue,T> onSuccess, Func<TError, T> onError, out T keptValue); 
-public Result KeepEither<T1, T2>(Func<TValue,T1> onSuccess, Func<TError, T2> onError, out T1 keptOnSuccess, out T2 keptOnError);
+public Result<TValue, TError> KeepEither<T>(Func<TValue,T> onSuccess, Func<TError, T> onError, out T keptValue); 
+public Result<TValue, TError> KeepEither<T1, T2>(Func<TValue,T1> onSuccess, Func<TError, T2> onError, out T1 keptOnSuccess, out T2 keptOnError);
 ```
 
 ### AsPlainResult
