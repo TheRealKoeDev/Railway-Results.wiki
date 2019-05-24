@@ -105,7 +105,7 @@ public Result<TValue, TError> BindOnError<TError>(Func<Result<TValue, TError>> o
 
 ### Ensure
 ```csharp
-public Result Ensure(Func<TValue, bool> condition);
+public Result<TValue> Ensure(Func<TValue, bool> condition);
 ```
 
 ### Match
@@ -114,18 +114,18 @@ public T Match<T>(Func<TValue, T> onSuccess, Func<T> onError);
 ```
 ### KeepOnSuccess
 ```csharp
-public Result KeepOnSuccess<T>(Func<TValue, T> onSuccess, out T kept);
+public Result<TValue> KeepOnSuccess<T>(Func<TValue, T> onSuccess, out T kept);
 ```
 
 ### KeepOnError
 ```csharp
-public Result KeepOnError<T>(Func<T> onError, out T kept);
+public Result<TValue> KeepOnError<T>(Func<T> onError, out T kept);
 ```
 
 ### KeepEither
 ```csharp
-public Result KeepEither<T>(Func<TValue, T> onSuccess, Func<T> onError, out T keptValue); 
-public Result KeepEither<T1, T2>(Func<TValue, T1> onSuccess, Func<T2> onError, out T1 keptOnSuccess, out T2 keptOnError);
+public Result<TValue> KeepEither<T>(Func<TValue, T> onSuccess, Func<T> onError, out T keptValue); 
+public Result<TValue> KeepEither<T1, T2>(Func<TValue, T1> onSuccess, Func<T2> onError, out T1 keptOnSuccess, out T2 keptOnError);
 ```
 
 ### AsPlainResult
