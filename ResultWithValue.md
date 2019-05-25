@@ -17,17 +17,17 @@ public static Result<string> GetPageContent(string address)
     }
 }
 
-public static Result StoreContent(string content, string filename)
+public static Result<string> StoreContent(string content, string filename)
 {
     try
     {
         DirectoryInfo directory = Directory.CreateDirectory(Path.GetFullPath(Path.Combine(Environment.CurrentDirectory, "example-downloads")));
         File.WriteAllText(directory.FullName + "\\" + Path.GetFileName(filename), content);
-        return true;
+        return "Success";
     }
     catch
     {
-        return false;
+        return Result<string>.Error();
     }
 }
 
@@ -37,9 +37,9 @@ public static void Main()
 
     string status = GetPageContent(address)
     .Bind(content => StoreContent(content, address + ".html"))
-    .Match(() => "succeeded", () => "failed");
+    .Match(message => message, () => "Error");
 
-     Console.WriteLine($"{address} download and storage has {status}.");
+     Console.WriteLine($"{address} download and storage ended with status: {status}.");
      Console.ReadLine();
 }
 ```
