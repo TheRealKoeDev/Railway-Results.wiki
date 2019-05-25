@@ -43,13 +43,7 @@ public static Result<string, Error> StoreContent(string content, string filename
     try
     {
         DirectoryInfo directory = Directory.CreateDirectory(Path.GetFullPath(Path.Combine(Environment.CurrentDirectory, "example-downloads")));
-        using (FileStream filestream = File.Create(directory.FullName + "\\" + Path.GetFileName(filename)))
-        {
-            using (StreamWriter streamwriter = new StreamWriter(filestream))
-            {
-                streamwriter.Write(content);
-            }
-        }
+        File.WriteAllText(directory.FullName + "\\" + Path.GetFileName(filename), content);
         return "Message: Content of was sucessfully stored.";
     }
     catch(Exception e)
