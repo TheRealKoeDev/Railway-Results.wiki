@@ -39,7 +39,7 @@ public static void Main()
     .Bind(content => StoreContent(content, address + ".html"))
     .Match(message => message, () => "Error");
 
-     Console.WriteLine($"{address} download and storage ended with status: {status}.");
+     Console.WriteLine($"{address} download and storage ended with status: {status}");
      Console.ReadLine();
 }
 ```
