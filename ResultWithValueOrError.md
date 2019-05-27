@@ -44,7 +44,7 @@ public static Result<string, Error> StoreContent(string content, string filename
     {
         DirectoryInfo directory = Directory.CreateDirectory(Path.GetFullPath(Path.Combine(Environment.CurrentDirectory, "example-downloads")));
         File.WriteAllText(directory.FullName + "\\" + Path.GetFileName(filename), content);
-        return "Message: Content of was sucessfully stored.";
+        return "Message: Content was sucessfully stored.";
     }
     catch(Exception e)
     {
