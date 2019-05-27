@@ -19,7 +19,7 @@ public class Error
     {
         return  $"Error: {Message} \n" +
                 $"Time: {CreatedAt} \n" +                       
-                $"{(Exception == null ? string.Empty : "Exception: " + Exception.Message)}";
+                (Exception == null ? string.Empty : "Exception: " + Exception.Message);
     }
 }
 
