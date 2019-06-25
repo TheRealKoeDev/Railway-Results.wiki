@@ -4,7 +4,7 @@ NameSpace: KoeLib.Patterns.Railway.Results
 ```csharp
 
 public static ResultOrError<string> NetworkIsAvailable()
-    => NetworkInterface.GetIsNetworkAvailable() ? ResultWithError<string>.Success() : "No network connection available.";
+    => NetworkInterface.GetIsNetworkAvailable() ? ResultOrError<string>.Success() : "No network connection available.";
 
 public static ResultOrError<string> CanPingAddress(string address, int timeout)
 {
@@ -13,7 +13,7 @@ public static ResultOrError<string> CanPingAddress(string address, int timeout)
         try
         {
             bool success = ping.Send(address, timeout).Status == IPStatus.Success;
-            return success ? ResultWithError<string>.Success() : "Ping failed.";
+            return success ? ResultOrError<string>.Success() : "Ping failed.";
         }
         catch(Exception e)
         {
