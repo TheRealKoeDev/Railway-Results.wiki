@@ -44,6 +44,7 @@ public static implicit operator Result(bool success);
 ### Create
 ```csharp
 public static Result Create(bool success);
+public static Result<TValue> Create<TValue>(bool success, Func<TValue> valueFunc);
 ```
 
 ### Success
