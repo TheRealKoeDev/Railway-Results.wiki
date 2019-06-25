@@ -53,11 +53,6 @@ public static implicit operator Result(Result<TValue> result);
 
 ## Static Methods
 
-### Create
-```csharp
-public static Result<TValue> Create(bool success, Func<TValue> valueFunc);
-```
-
 ### Success
 ```csharp
 public static Result<TValue> Success(TValue value);
