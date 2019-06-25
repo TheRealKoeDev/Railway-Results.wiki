@@ -78,11 +78,6 @@ public static implicit operator ResultWithError<TError>(Result<TValue, TError> r
 
 ## Static Methods
 
-### Create
-```csharp
-public static Result<TValue, TError> Create(bool success, Func<TValue> valueFunc, Func<TError> errorFunc);
-```
-
 ### Success
 ```csharp
 public static Result<TValue, TError> Success(TValue value);
