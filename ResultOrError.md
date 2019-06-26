@@ -45,8 +45,9 @@ public static implicit operator Result(Result<TValue, TError> result);
 ## Static Methods
 
 ### Create
+In Seperate class ResultOrError.
 ```csharp
-public static ResultOrError<TError> Create(bool success, Func<TError> errorFunc);
+public static ResultOrError<TError> Create<TError>(bool success, Func<TError> errorFunc);
 ```
 
 ### Success
