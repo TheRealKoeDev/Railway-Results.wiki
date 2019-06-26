@@ -73,7 +73,7 @@ public static implicit operator Result<TValue, TError>(TError error);
 
 public static implicit operator Result(Result<TValue, TError> result);
 public static implicit operator Result<TValue>(Result<TValue, TError> result);
-public static implicit operator ResultWithError<TError>(Result<TValue, TError> result);
+public static implicit operator ResultOrError<TError>(Result<TValue, TError> result);
 ```
 
 ## Static Methods
@@ -160,5 +160,5 @@ public Result<TValue> AsResultWithValue();
 
 ### AsResultWithError
 ```csharp
-public ResultWithError<TError> AsResultWithError();
+public ResultOrError<TError> AsResultWithError();
 ```
