@@ -1,5 +1,5 @@
 ## Monads
 * [Result](https://github.com/TheRealKoeDev/Railway-Results/wiki/Result)
-* [Result< Value >](https://github.com/TheRealKoeDev/Railway-Results/wiki/ResultOfValue)
-* [ResultOrError< Error >](https://github.com/TheRealKoeDev/Railway-Results/wiki/ResultOrError)
-* [Result< Value, Error >](https://github.com/TheRealKoeDev/Railway-Results/wiki/ResultOfValueOrError)
+* [ResultᐸValueᐳ](https://github.com/TheRealKoeDev/Railway-Results/wiki/ResultOfValue)
+* [ResultOrErrorᐸErrorᐳ](https://github.com/TheRealKoeDev/Railway-Results/wiki/ResultOrError)
+* [ResultᐸValue, Errorᐳ](https://github.com/TheRealKoeDev/Railway-Results/wiki/ResultOfValueOrError)
