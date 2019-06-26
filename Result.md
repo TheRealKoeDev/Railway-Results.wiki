@@ -78,14 +78,14 @@ public Result<TValue> OnSuccess<TValue>(Func<TValue> onSuccess);
 ### OnError
 ```csharp
 public Result OnError(Action onError);
-public ResultWithError<TError> OnError<TError>(Func<TError> onError);
+public ResultOrError<TError> OnError<TError>(Func<TError> onError);
 ```
 
 ### Either
 ```csharp
 public Result Either(Action onSuccess, Action onError);
 public Result<TValue> Either<TValue>(Func<TValue> onSuccess, Action onError);
-public ResultWithError<TError> Either<TError>(Action onSuccess, Func<TError> onError);
+public ResultOrError<TError> Either<TError>(Action onSuccess, Func<TError> onError);
 public Result<TValue,TError> Either<TValue,TError>(Func<TValue> onSuccess, Func<TError> onError);
 ```
 
@@ -99,7 +99,7 @@ public TResult Bind<TResult>(Func<TResult> onSuccess, Func<TResult> onError) whe
 ### BindOnError
 ```csharp
 public Result BindOnError(Func<Result> onError);
-public ResultWithError<TError> BindOnError<TError>(Func<ResultWithError<TError>> onError);
+public ResultOrError<TError> BindOnError<TError>(Func<ResultOrError<TError>> onError);
 ```
 
 ### Ensure
