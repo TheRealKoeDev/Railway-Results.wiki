@@ -70,13 +70,18 @@ public Result<TValue, TError> OnSuccess<TValue>(Func<TValue> onSuccess);
 
 ### OnError
 ```csharp
-public ResultOrError<TError> OnError(Action onError);
+public ResultOrError<TError> OnError(Action<TError> onError);
 public ResultOrError<TNewError> OnError<TNewError>(Func<TError, TNewError> onError);
+```
+
+### FixOnError
+```csharp
+public ResultOrError<TError> OnError(Action<TError> onError);
 ```
 
 ### Either
 ```csharp
-public ResultOrError<TError> Either(Action<TValue> onSuccess, Action<TError> onError);
+public ResultOrError<TError> Either(Action onSuccess, Action<TError> onError);
 public Result<TValue, TError> Either<TValue>(Func<TValue> onSuccess, Action<TError> onError);
 public ResultOrError<TNewError> Either<TNewError>(Action onSuccess, Func<TError, TNewError> onError);
 public Result<TValue, TNewError> Either<TValue, TNewError>(Func<TValue> onSuccess, Func<TError, TNewError> onError);
