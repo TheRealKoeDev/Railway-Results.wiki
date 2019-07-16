@@ -80,6 +80,10 @@ public Result<TValue> OnSuccess<TValue>(Func<TValue> onSuccess);
 public Result OnError(Action onError);
 public ResultOrError<TError> OnError<TError>(Func<TError> onError);
 ```
+### FixOnError
+```csharp
+public Result FixOnError(Action onError);
+```
 
 ### Either
 ```csharp
