@@ -11,12 +11,13 @@ public static TResult Then<TResult, TNewResult>(this TResult target, Func<TResul
 ```
 
 ### Try
-```
+``` csharp
 public static TryCatchResult<T> Try<TResult, T>(this TResult result, Func<TResult, T> resultFunc)
     where TResult : IResult
 ```
 
 ### Keep
-```
-public static TResult Keep<TResult, T>(this TResult target, Func<T> keepFunc, out T keptValue) where TResult: IResult;
+``` csharp
+public static TResult Keep<T, TResult>(this TResult target, Func<T> keepFunc, out T kept)
+    where TResult: IResult
 ```
