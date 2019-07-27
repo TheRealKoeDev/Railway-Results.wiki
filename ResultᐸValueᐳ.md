@@ -79,7 +79,7 @@ public Result<TValue, TError> OnError<TError>(Func<TError> onError);
 
 ### FixOnError
 ```csharp
-public Result<TValue, TError> OnError<TError>(Func<TError> onError);
+public Result<TValue> FixOnError(Action onError);
 ```
 
 ### Either
