@@ -77,6 +77,11 @@ public Result<TValue> OnError(Action onError);
 public Result<TValue, TError> OnError<TError>(Func<TError> onError);
 ```
 
+### FixOnError
+```csharp
+public Result<TValue, TError> OnError<TError>(Func<TError> onError);
+```
+
 ### Either
 ```csharp
 public Result<TValue> Either(Action<TValue> onSuccess, Action onError);
