@@ -102,7 +102,7 @@ public Result<TValue, TError> OnError(Action onError);
 public Result<TValue, TNewError> OnError<TNewError>(Func<TError, TNewError> onError);
 ```
 
-### OnFixError
+### FixOnError
 ```csharp
 public Result<TValue, TError> OnFixError(Func<TError, TValue> onError);
 ```
